@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navegador-web privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1d1d1f; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.3rem; }
+  .meta { color: #555; margin-top: 0; }
+  .summary { background: #f4f4f8; border-left: 4px solid #6a4fb3; padding: 0.8rem 1rem; }
+  code { background: #f0f0f0; padding: 0.1rem 0.3rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<h1>navegador-web privacy policy</h1>
+<p class="meta">Last updated: December 25, 2026<br>
+Developer: dhareal1 · Contact: <a href="mailto:dhareal1@gmail.com">dhareal1@gmail.com</a></p>
+
+<p class="summary"><strong>In short:</strong> navegador-web does not collect, sell, or share your personal information.
+It has no accounts, no analytics, and no servers of its own. Your settings, bookmarks, and passwords stay on your
+computer. The websites you visit, the search provider you choose, and a few other services you turn on receive the
+requests they need to work, as described below.</p>
+
+<h2>1. What stays on your computer</h2>
+<p>navegador-web saves the following on your computer only. None of it is sent to the developer.</p>
+<ul>
+  <li><strong>Settings, bookmarks, and blocking statistics</strong> are saved in a file called <code>isave.json</code>.</li>
+  <li><strong>Themes</strong> you create or import are saved in a themes folder.</li>
+  <li><strong>Copies of filter lists</strong> used for ad and tracker blocking are saved in a filters folder.</li>
+  <li><strong>Saved passwords</strong> are kept in an encrypted vault file, <code>passwords.vault</code>. Each record has its own
+  encryption key. Your master password unlocks the key that protects the records. The master password itself is never stored
+  and never sent anywhere.</li>
+  <li><strong>Cookies</strong> are kept on your computer only if you choose to save and load them in Settings &gt; General. If you choose to delete them, they are removed when you close the browser. Sites you visit can keep cookies only as the setting allows.</li>
+  <li><strong>Other website data</strong>, such as the page cache, is handled by the browser engine. Deleting the data folder removes anything the engine saved there.</li>
+  <li><strong>Downloaded files</strong> are saved to the folder you choose.</li>
+  <li><strong>The blocked-request log</strong> is kept in memory only and is cleared when you close the browser.</li>
+  <li><strong>Crash details</strong> are written to a file called <code>crash.log</code> if the program crashes. They stay on your computer unless you choose to send them. The next time you start navegador-web, you can read the report, edit out anything personal, and send it yourself through your email program. Nothing is sent without that.</li>
+</ul>
+<p>The data folder is <code>%APPDATA%\Mini Browser</code> on Windows. You can open it and delete it at any time, which removes
+everything navegador-web has stored.</p>
+
+<h2>2. Services that receive requests</h2>
+<p>Some features connect to other services. Only the services listed here are contacted, and only when you use the feature.</p>
+<ul>
+  <li><strong>Websites you visit.</strong> Pages load directly from the websites you open. Cookies those websites set are kept only for the current session (see section 1). Those websites and their own service
+  providers receive your requests, and their privacy policies apply.</li>
+  <li><strong>Your search provider.</strong> When you search from the address bar, your search words are sent to the search provider you
+  chose in Settings, or to the custom address you entered. That provider's privacy policy applies to those searches.</li>
+  <li><strong>Filter list hosts.</strong> To keep ad and tracker blocking up to date, navegador-web downloads the filter lists you have
+  turned on (EasyList and EasyPrivacy by default, plus any lists you add). These hosts can see your IP address and the time of the request.</li>
+  <li><strong>Theme addresses.</strong> If you import a theme from a web address, navegador-web downloads that one file. The host can see
+  your IP address and the time of the request. Theme files contain only color settings.</li>
+  <li><strong>Pwned Passwords (Have I Been Pwned).</strong> When you press Check for breaches, navegador-web sends only the first five
+  characters of each password's SHA-1 hash. The service never receives your passwords or account names.</li>
+  <li><strong>Crash report (only if you choose to send it).</strong> The report goes through your own email program to dhareal1@gmail.com. It's sent only after you press Send, tick the agreement, and send the email yourself.</li>
+  <li><strong>Microsoft Store update check (Store version only).</strong> The Store version asks the Microsoft Store whether an update is available. Microsoft handles that request under its own policies.</li>
+  <li><strong>Donation pages (optional).</strong> Donations are optional and not required. Your yes or no answer to the donation terms is saved on your computer only. The Donate tab can open a PayPal or Cash App payment page in a new tab. Those services
+  handle your payment and receive the details you enter there. The amount you choose becomes part of the page address. navegador-web
+  does not take payments and does not receive your payment details.</li>
+  <li><strong>Update checks (direct downloads only).</strong> The version of navegador-web downloaded from its own website checks
+  the update address for the latest version number, and it downloads updates from that address. That request shows your IP address to
+  the website that answers it, as any website request does. The Microsoft Store version does not check for updates itself.</li>
+  <li><strong>The browser engine.</strong> navegador-web uses Qt WebEngine, which is built on the Chromium engine. That engine is
+  third-party software and may make its own network requests, for example for security or component updates. Its own documentation
+  describes them.</li>
+</ul>
+
+<h2>3. Ad and tracker blocking</h2>
+<p>Blocking happens on your computer. Requests that match a blocking rule are never sent. Blocking totals are counted and saved on
+your computer. They are not sent anywhere. You can turn off ad blocking, pop-up blocking, and third-party cookie blocking in Settings.</p>
+<p>Pop-up blocking happens on your computer. Pop-ups that you open by clicking a link are not blocked. With third-party cookie
+blocking turned on, cookies that other websites try to set are refused.</p>
+
+<h2>4. Passwords and the vault</h2>
+<p>If you choose to save a password, navegador-web stores it in the encrypted vault on your computer. Passwords are encrypted
+  with <strong>AES-256-GCM</strong>, an authenticated encryption method, and each saved record has its own encryption key. The
+  keys are protected by a key derived from your master password with <strong>PBKDF2-HMAC-SHA256</strong> at 1,000,000 iterations.
+  Your master password is never stored or sent anywhere. Passwords are not uploaded or synced to any service.</p>
+<p>Passwords are filled in only on the site they were saved for, and only on secure (https) pages or on this computer. You decide
+when to save a password and when to fill one in.</p>
+<p>Exporting passwords creates a plain-text CSV file, and navegador-web warns you first. Keep that file private and delete it when
+you no longer need it.</p>
+<p>If you choose to keep the vault unlocked on this computer, its key is stored in your system keychain: Windows Credential Manager.</p>
+<p>Unlocking the vault with Windows Hello uses Windows' own verification (your PIN, fingerprint, or face). navegador-web only learns
+whether Windows approved the request. It never sees your PIN or fingerprint.</p>
+
+<h2>5. Downloads and virus checks</h2>
+<p>Downloaded files are saved to the folder you choose. Each finished download can be scanned on your computer by ClamAV or Windows
+Defender. That scan stays on your computer. The Open button opens a downloaded file with an app on your computer. Check downloads
+with your own security software before you open them.</p>
+
+<h2>6. Default browser</h2>
+<p>Setting navegador-web as your default browser changes a setting on your computer only: a registry entry for your user account.</p>
+
+<h2>7. Children</h2>
+<p>navegador-web does not ask for, collect, or store personal information from anyone, including children.</p>
+
+<h2>8. Your choices</h2>
+<ul>
+  <li>Change the search provider, the homepage, and the blocking options in Settings.</li>
+  <li>Lock the vault, change the master password, export or delete your passwords, and turn off password offers and autofill.</li>
+  <li>Remove bookmarks, delete filter lists and themes, and delete the data folder to remove everything the program has stored.</li>
+  <li>Choose in Settings &gt; General whether cookies are saved and loaded or deleted when you close the browser. You can also turn on Block third-party cookies in Settings.</li>
+  <li>Turn off the optional services above, or never use them.</li>
+</ul>
+
+<h2>9. Changes to this policy</h2>
+<p>This policy may change. The date at the top shows the latest version.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy can be sent to <a href="mailto:dhareal1@gmail.com">dhareal1@gmail.com</a>.</p>
+
+</body>
+</html>
